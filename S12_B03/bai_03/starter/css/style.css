@@ -88,40 +88,39 @@ h1 {
   text-align: center;
 }
 
-.site-header{
+.site-header {
   display: flex;
+  flex-direction: column;
   gap: 12px;
   padding: 12px 16px;
-  background-color: #ffffff;
-  flex-direction: column;
   border-bottom: 1px solid #d6dce5;
+  background-color: #ffffff;
 }
 
-.main-nav ul{
+.main-nav ul {
   display: flex;
+  flex-direction: column;
   gap: 4px;
   padding: 0;
-  list-style: none;
-  flex-direction: column;
   margin: 0;
+  list-style: none;
 }
 
-.main-nav a{
+.main-nav a {
+  display: block;
   padding: 10px 12px;
   border-radius: 8px;
+  font-weight: 700;
   text-decoration: none;
   color: #1d4ed8;
   background-color: #e8eefc;
-  display: block;
-  font-weight: 700;
 }
 
-.cart-link{
+.cart-link {
   display: block;
   padding: 10px 16px;
   border-radius: 8px;
   font-weight: 700;
-  list-style: none;
   background-color: #ffb020;
   text-align: center;
   text-decoration: none;
